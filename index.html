@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para você ❤️ 2026 ❤️ </title>
+  <style>
+    <button onclick="tocarMusica()">
+  Executar trilha sonora 🎧
+</button>
+
+<audio id="musica" src="musica.mp3" preload="auto"></audio>
+
+<script>
+  function tocarMusica() {
+    const audio = document.getElementById("musica");
+    audio.play().catch(error => {
+      console.log("Erro ao tentar tocar:", error);
+    });
+  }
+</script>
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #19077e;
+      color: #f8fafc;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background: #f43f5e;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e11d48;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Dalton e Vaz Licurgo Martins  ❤️</h1>
+  
+  <p>Desde 22.agosto.2025.</p>
+
+  <button onclick="tocarMusica()">
+  Executar trilha sonora 🎧
+</button>
+
+<button onclick="tocarMusica()">
+  Executar trilha sonora 🎧
+</button>
+
+<audio id="musica" src="musica.mp3" preload="auto"></audio>
+
+<script>
+  function tocarMusica() {
+    const audio = document.getElementById("musica");
+    audio.play().catch(error => {
+      console.log("Erro ao tentar tocar:", error);
+    });
+  }
+</script>
